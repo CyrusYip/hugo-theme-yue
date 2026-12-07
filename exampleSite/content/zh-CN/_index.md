@@ -4,4 +4,4 @@ draft: false
 title: 主页
 ---
 
-Yue 是极简的 Hugo 主题。源代码：<https://github.com/CyrusYip/hugo-theme-yue>。
+Yue（月）是极简的 Hugo 主题。源代码：<https://github.com/CyrusYip/hugo-theme-yue>。

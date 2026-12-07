@@ -2,7 +2,7 @@
 
 **[Demo website](https://yue.cyrusyip.org/)** | [Changelog](CHANGELOG.md)
 
-Yue is a minimal, multilingual and customizable Hugo theme, suitable for blogging.
+Yue (月, the moon 🌙) is a minimal, multilingual and customizable Hugo theme, suitable for blogging.
 
 ## Screenshots
 
