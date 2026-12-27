@@ -1,5 +1,21 @@
 <!-- Timezone: UTC -->
 
+## 2026-12-27
+
+`translationKey` was deprecated in Hugo v0.173.0, see [Deprecation of translationKey - tips & tricks - HUGO](https://discourse.gohugo.io/t/deprecation-of-translationkey/58364).
+
+**Hugo v0.173.0 or newer is required for hugo-theme-yue**.
+
+If you change the URL of a post, redirect the old URL into the new one. If there are reader comments, you also need to migrate them.
+
+If you don't want to change the URL, you can manually add the links in posts.
+
+```
+English: [How to Install the Latest Microcode on Proxmox VE (Debian stable)](/en/posts/2023/01/31/install-microcode-on-proxmox/)
+
+Chinese: [在 Proxmox VE 安装最新 microcode](/zh-cn/posts/2023/09/20/install-microcode-on-proxmox/)
+```
+
 ## 2026-10-28
 
 Title is put above the date in `/posts/` and `/tags/tag-1/` for consistency.

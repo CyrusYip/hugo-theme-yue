@@ -1,7 +1,7 @@
 # Default config
 module:
   hugoVersion:
-    min: 0.167.0
+    min: 0.173.0
 
 params:
   toc: true # Table of Contents

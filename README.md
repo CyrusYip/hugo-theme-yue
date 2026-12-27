@@ -184,6 +184,15 @@ title: Chinese Tags
 ---
 ```
 
+#### Post translation
+
+To link posts in different languages together, use the same filename.
+
+```
+content/en/posts/post-1.md
+content/zh-CN/posts/post-1.md
+```
+
 ## Customize
 
 Yue allows you to customize favicon, styles (CSS), and contents (HTML).
