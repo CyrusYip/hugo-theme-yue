@@ -1,14 +1,14 @@
 /* Light theme by default */
 /* Generated using: hugo gen chromastyles --style gruvbox-light */
-/* Background */ .bg { color:#3c3836;background-color:#fbf1c7; }
-/* PreWrapper */ .chroma { color:#3c3836;background-color:#fbf1c7;-webkit-text-size-adjust:none; }
+/* Background */ .bg { color:#3c3836;background-color:#fbf1c7 }
+/* PreWrapper */ .chroma { color:#3c3836;background-color:#fbf1c7;-webkit-text-size-adjust:none }
 /* LineLink */ .chroma .lnlinks { outline:none;text-decoration:none;color:inherit }
-/* LineTableTD */ .chroma .lntd { vertical-align:top;padding:0;margin:0;border:0; }
-/* LineTable */ .chroma .lntable { border-spacing:0;padding:0;margin:0;border:0; }
-/* LineHighlight */ .chroma .hl { background-color:#e1d8b3 }
-/* LineNumbersTable */ .chroma .lnt { white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#9d9b9a }
+/* LineTableTD */ .chroma .lntd { vertical-align:top;padding:0;margin:0;border:0 }
+/* LineTable */ .chroma .lntable { border-spacing:0;padding:0;margin:0;border:0 }
+/* LineHighlight */ .chroma .hl { display:flex;background-color:#e1d8b3 }
+/* LineNumbersTable */ .chroma .lnt { display:flex;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#9d9b9a }
 /* LineNumbers */ .chroma .ln { white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#9d9b9a }
-/* Line */ .chroma .line { display:flex; }
+/* Line */ .chroma .line { display:flex }
 /* Keyword */ .chroma .k { color:#af3a03 }
 /* KeywordConstant */ .chroma .kc { color:#af3a03 }
 /* KeywordDeclaration */ .chroma .kd { color:#af3a03 }
@@ -72,15 +72,15 @@
 /* Dark theme */
 @media (prefers-color-scheme: dark) {
   /* Generated using: hugo gen chromastyles --style gruvbox */
-  /* Background */ .bg { color:#ebdbb2;background-color:#282828; }
-  /* PreWrapper */ .chroma { color:#ebdbb2;background-color:#282828;-webkit-text-size-adjust:none; }
+  /* Background */ .bg { color:#ebdbb2;background-color:#282828 }
+  /* PreWrapper */ .chroma { color:#ebdbb2;background-color:#282828;-webkit-text-size-adjust:none }
   /* LineLink */ .chroma .lnlinks { outline:none;text-decoration:none;color:inherit }
-  /* LineTableTD */ .chroma .lntd { vertical-align:top;padding:0;margin:0;border:0; }
-  /* LineTable */ .chroma .lntable { border-spacing:0;padding:0;margin:0;border:0; }
-  /* LineHighlight */ .chroma .hl { background-color:#3d3d3d }
-  /* LineNumbersTable */ .chroma .lnt { white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#756d59 }
+  /* LineTableTD */ .chroma .lntd { vertical-align:top;padding:0;margin:0;border:0 }
+  /* LineTable */ .chroma .lntable { border-spacing:0;padding:0;margin:0;border:0 }
+  /* LineHighlight */ .chroma .hl { display:flex;background-color:#3d3d3d }
+  /* LineNumbersTable */ .chroma .lnt { display:flex;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#756d59 }
   /* LineNumbers */ .chroma .ln { white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#756d59 }
-  /* Line */ .chroma .line { display:flex; }
+  /* Line */ .chroma .line { display:flex }
   /* Keyword */ .chroma .k { color:#fe8019 }
   /* KeywordConstant */ .chroma .kc { color:#fe8019 }
   /* KeywordDeclaration */ .chroma .kd { color:#fe8019 }
